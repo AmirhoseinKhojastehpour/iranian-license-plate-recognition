@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Created at runtime
+yolov5/
+runs_local/
+runs/
+history.json
+
+# Base weights downloaded by Ultralytics (only models/best.pt and models/CharsYolo.pt are tracked)
+yolo11n.pt
+yolov5*.pt
+
+# Local test and benchmark images
+assets/
+
+# Thesis, archives, papers
+*.pdf
+*.zip
+articles/
+
+# macOS
+.DS_Store
